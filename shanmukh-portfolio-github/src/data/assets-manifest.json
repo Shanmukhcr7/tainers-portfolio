@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-04T09:21:38.610Z",
+  "stats": {
+    "total": 3,
+    "photos": 3,
+    "videos": 0,
+    "projects": 0,
+    "thumbnails": 0,
+    "profile": 0,
+    "documents": 0
+  },
+  "photos": [
+    {
+      "id": "photo-photos-screenshot-2025-10-28-221732-png",
+      "slug": "screenshot-2025-10-28-221732",
+      "filename": "Screenshot 2025-10-28 221732.png",
+      "relativePath": "photos/Screenshot 2025-10-28 221732.png",
+      "src": "/assets/photos/Screenshot%202025-10-28%20221732.png",
+      "group": "photo",
+      "mediaType": "image",
+      "extension": "png",
+      "title": "Screenshot 2025 10 28 221732",
+      "category": "Visual Creations",
+      "tags": [
+        "Visual Creations"
+      ],
+      "width": 112,
+      "height": 44,
+      "aspectRatio": 2.5455,
+      "sizeBytes": 1382
+    },
+    {
+      "id": "photo-photos-screenshot-2025-10-28-221755-png",
+      "slug": "screenshot-2025-10-28-221755",
+      "filename": "Screenshot 2025-10-28 221755.png",
+      "relativePath": "photos/Screenshot 2025-10-28 221755.png",
+      "src": "/assets/photos/Screenshot%202025-10-28%20221755.png",
+      "group": "photo",
+      "mediaType": "image",
+      "extension": "png",
+      "title": "Screenshot 2025 10 28 221755",
+      "category": "Visual Creations",
+      "tags": [
+        "Visual Creations"
+      ],
+      "width": 1590,
+      "height": 717,
+      "aspectRatio": 2.2176,
+      "sizeBytes": 98499
+    },
+    {
+      "id": "photo-photos-screenshot-2025-10-28-221933-png",
+      "slug": "screenshot-2025-10-28-221933",
+      "filename": "Screenshot 2025-10-28 221933.png",
+      "relativePath": "photos/Screenshot 2025-10-28 221933.png",
+      "src": "/assets/photos/Screenshot%202025-10-28%20221933.png",
+      "group": "photo",
+      "mediaType": "image",
+      "extension": "png",
+      "title": "Screenshot 2025 10 28 221933",
+      "category": "Visual Creations",
+      "tags": [
+        "Visual Creations"
+      ],
+      "width": 819,
+      "height": 309,
+      "aspectRatio": 2.6505,
+      "sizeBytes": 31462
+    }
+  ],
+  "videos": [],
+  "projects": [],
+  "thumbnails": [],
+  "profile": [],
+  "documents": [],
+  "all": [
+    {
+      "id": "photo-photos-screenshot-2025-10-28-221732-png",
+      "slug": "screenshot-2025-10-28-221732",
+      "filename": "Screenshot 2025-10-28 221732.png",
+      "relativePath": "photos/Screenshot 2025-10-28 221732.png",
+      "src": "/assets/photos/Screenshot%202025-10-28%20221732.png",
+      "group": "photo",
+      "mediaType": "image",
+      "extension": "png",
+      "title": "Screenshot 2025 10 28 221732",
+      "category": "Visual Creations",
+      "tags": [
+        "Visual Creations"
+      ],
+      "width": 112,
+      "height": 44,
+      "aspectRatio": 2.5455,
+      "sizeBytes": 1382
+    },
+    {
+      "id": "photo-photos-screenshot-2025-10-28-221755-png",
+      "slug": "screenshot-2025-10-28-221755",
+      "filename": "Screenshot 2025-10-28 221755.png",
+      "relativePath": "photos/Screenshot 2025-10-28 221755.png",
+      "src": "/assets/photos/Screenshot%202025-10-28%20221755.png",
+      "group": "photo",
+      "mediaType": "image",
+      "extension": "png",
+      "title": "Screenshot 2025 10 28 221755",
+      "category": "Visual Creations",
+      "tags": [
+        "Visual Creations"
+      ],
+      "width": 1590,
+      "height": 717,
+      "aspectRatio": 2.2176,
+      "sizeBytes": 98499
+    },
+    {
+      "id": "photo-photos-screenshot-2025-10-28-221933-png",
+      "slug": "screenshot-2025-10-28-221933",
+      "filename": "Screenshot 2025-10-28 221933.png",
+      "relativePath": "photos/Screenshot 2025-10-28 221933.png",
+      "src": "/assets/photos/Screenshot%202025-10-28%20221933.png",
+      "group": "photo",
+      "mediaType": "image",
+      "extension": "png",
+      "title": "Screenshot 2025 10 28 221933",
+      "category": "Visual Creations",
+      "tags": [
+        "Visual Creations"
+      ],
+      "width": 819,
+      "height": 309,
+      "aspectRatio": 2.6505,
+      "sizeBytes": 31462
+    }
+  ]
+}

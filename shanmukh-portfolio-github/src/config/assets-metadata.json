@@ -1,0 +1,4 @@
+{
+  "_comment": "Optional central metadata overrides keyed by relative path under public/assets (e.g. 'videos/ai-commercial-pizza-posto.mp4') or filename (e.g. 'krishna-character-design.webp'). Leave empty if relying on filename and folder-based discovery.",
+  "overrides": {}
+}
